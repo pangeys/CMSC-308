@@ -1,0 +1,59 @@
+body {
+  font-family: Optima;
+  background-image: url("2.jpg"); 
+  background-size: cover;          
+  background-position: center;     
+  background-repeat: no-repeat;    
+  min-height: 100vh;
+}
+
+.container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  border: 5px solid #05697a;
+  border-radius: 10px;
+  box-shadow: 0 30px 50px #61dee2;
+
+}
+
+h2 {
+  text-align: center;
+  color: white;
+}
+
+label {
+  display: block;
+  color: white;
+  margin-top: 10px;
+}
+
+input {
+  width: 325px;
+  padding: 8px;
+  background: rgba(11, 179, 179, 0.301);
+  margin-top: 5px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  width: 100px;
+  margin-top: 15px;
+  padding: 10px;
+  background: rgba(11, 179, 179, 0.301);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#output {
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+}
